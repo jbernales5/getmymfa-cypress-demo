@@ -1,0 +1,27 @@
+{
+  "name": "getmymfa-cypress-demo",
+  "version": "1.0.0",
+  "description": "Demo project: Automate SMS-based MFA login tests with Cypress and GetMyMFA",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "test": "cypress run --spec cypress/e2e/mfa-login.cy.ts"
+  },
+  "keywords": [
+    "cypress",
+    "mfa",
+    "2fa",
+    "e2e",
+    "testing",
+    "sms",
+    "automation",
+    "getmymfa"
+  ],
+  "author": "Jonathan Bernales",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^13.17.0",
+    "dotenv": "^16.4.7",
+    "typescript": "^5.7.0"
+  }
+}
